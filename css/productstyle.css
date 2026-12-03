@@ -224,6 +224,7 @@ main.container > .row > [class~="md:col-5"] {
     background: var(--secondary-color);
     color: #ffffff;
     font-size: 1.125rem;
+    font-weight: bold;
 }
 
 /* ---------- Footer ---------- */
