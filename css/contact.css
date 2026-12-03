@@ -90,7 +90,7 @@
 }
 
 .email-button {
-	background: var(--teal);
+	background: var(--teal-dark);
 	color: var(--cream);
 	width: 25%;
 	place-self: center;
