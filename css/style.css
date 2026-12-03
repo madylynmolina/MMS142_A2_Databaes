@@ -188,7 +188,7 @@ button:focus-visible {
 
 /* ---------- Footer ---------- */
 .site-footer {
-  background: var(--teal);
+  background: var(--teal-dark);
   color: var(--cream);
   padding: 3rem 0;
   font-size: 1.125rem;
